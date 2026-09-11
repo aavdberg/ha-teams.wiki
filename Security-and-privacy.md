@@ -57,6 +57,8 @@ Do not manually copy `.storage` files into bug reports.
 
 ha-teams redacts access tokens, refresh tokens, ID tokens, authentication
 implementation identifiers, Team IDs, and Channel IDs from its diagnostics.
+Team and Channel display names are not currently redacted and must be reviewed
+manually.
 
 Redaction is a safety layer, not a substitute for review. Before sharing:
 

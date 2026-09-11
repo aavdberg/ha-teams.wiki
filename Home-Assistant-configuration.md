@@ -5,15 +5,17 @@ and [installation](Installation) before following this page.
 
 ## 1. Add Application Credentials
 
-1. Go to **Settings > Devices & services > Application Credentials**.
-2. Select **Add Application Credential**.
-3. Choose **Microsoft Teams**.
-4. Enter the Application (client) ID from the Entra app registration.
-5. Leave **Client Secret** empty.
+1. Go to **Settings > Devices & services**.
+2. Open the three-dot menu and select **Application Credentials**. You can
+   also open `/config/application_credentials` on your Home Assistant instance.
+3. Select **Add Application Credential**.
+4. Choose **Microsoft Teams**.
+5. Enter the Application (client) ID from the Entra app registration.
+6. Enter a harmless placeholder such as `not-used` in **Client Secret** if the
+   form requires a value.
 
-If your Home Assistant version requires a value in the Client Secret field,
-enter a harmless placeholder. ha-teams does not send that field during the
-token exchange. Never enter an unrelated real secret.
+ha-teams does not send the Client Secret field during the token exchange.
+Never enter an unrelated real secret.
 
 One Application Credential represents one Entra app registration. The selected
 tenant is stored for that authentication implementation, so use separate

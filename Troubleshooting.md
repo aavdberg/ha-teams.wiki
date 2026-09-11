@@ -16,6 +16,8 @@ Start with the symptom below. When collecting logs or diagnostics, follow the
 
 Install the integration and restart Home Assistant first. Application
 Credentials discovers authentication providers from installed integrations.
+Open it from the three-dot menu on **Settings > Devices & services**, or go
+directly to `/config/application_credentials`.
 
 ## AADSTS50194 during sign-in
 
@@ -162,8 +164,9 @@ ha-teams redacts:
 - Team IDs
 - Channel IDs
 
-Review the file yourself before sharing it. Names, environment details, or
-future fields may still be sensitive in your context.
+Team and Channel display names are not currently redacted. Review the file
+yourself before sharing it and remove names, environment details, or other
+fields that may be sensitive in your context.
 
 ## Enable debug logging temporarily
 

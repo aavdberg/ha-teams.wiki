@@ -112,6 +112,8 @@ Recommended practices:
 
 - Set `type` to `AdaptiveCard`.
 - Set `version` explicitly to `"1.5"` for predictable behavior.
+- If `version` is omitted, ha-teams adds its supported default version, which
+  is currently `"1.5"`.
 - Set `wrap: true` on variable-length text.
 - Test cards in the target Teams clients used by your users.
 - Keep payloads reasonably small.
